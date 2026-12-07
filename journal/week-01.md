@@ -34,12 +34,5 @@ Rule: divide bits by 8 to get bytes, then multiply by the number of weights.
 | 4 | Catch the AI out (5 questions, web search on) | All correct, held firm on "are you sure?". Search is grounding, not proof. |
 | 5 | Same rNPV prompt in Claude, ChatGPT, Gemini | All DOIs real, but each had a subtler flaw: memory steered toward a conflicted area, a later corrected secondary source, a correction notice cited instead of the paper. Open every citation. |
 
-## Best prompt I wrote this week
 
-(paste it here)
 
-## Reflection (3 lines)
-
-1. What worked:
-2. What failed:
-3. Which shortlisted company I would most want to cover, and why:
