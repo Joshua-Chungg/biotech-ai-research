@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dividend growth calculator</title>
+<meta name="claude:search" content="A calculator that compares two dividend shares side by side. Type a starting amount, a monthly amount, years and inflation, then a growth rate and dividend yield for each share. It draws both values as lines and shows each final year dividend in today's money. A second mode starts from the income wanted and works out how much to invest. Dark green page with a wide line chart. Also called a compound growth or dividend reinvestment calculator.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700&family=Inter:wght@400;600&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#00463c;--ink:#fff;--soft:#c5dcd3;--lime:#e6f5c8;--line:#2b6b60;--coral:#ff9a8a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+main{max-width:1240px;margin:auto;padding:clamp(20px,4vw,48px) max(5vw,16px)}
+h1{font:700 clamp(32px,5vw,48px)/1.05 "Inter Tight",Inter,sans-serif;margin:0 0 24px;text-wrap:balance}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body><main>
+<h1>Which share could pay me more?</h1>
+<style>
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:16px;align-items:end}
+.three{margin-top:16px;padding-top:14px;border-top:3px solid var(--lime)}
+.b{border-top:3px dashed var(--coral)}
+label{font-weight:600;font-size:15px}
+form input:not([type=radio]){display:block;width:100%;height:46px;margin-top:4px;padding:0 12px;font:16px Inter,sans-serif;color:#04251f;background:#fff;border:0;border-radius:6px}
+[hidden]{display:none!important}
+fieldset{border:0;margin:20px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px 24px}
+#dir{margin:0 0 16px}
+legend{font-weight:600;font-size:15px;padding:0}
+fieldset label{display:flex;align-items:center;gap:8px;min-height:44px;font-weight:400;font-size:16px;cursor:pointer}
+input[type=radio]{width:20px;height:20px;accent-color:var(--lime)}
+:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
+#err{color:var(--coral);font-weight:600;margin:8px 0 0;min-height:1.55em}
+</style>
+<fieldset id="dir"><legend>Work out</legend>
+<label><input type="radio" name="dir" id="fwd" checked>What I will get</label>
+<label><input type="radio" name="dir" id="goal">What I need to invest</label>
+</fieldset>
+<form id="f">
+<div class="g">
+<label>Starting amount (£)<input id="start" type="number" inputmode="decimal" min="0" step="any" value="1000"></label>
+<label id="tl" hidden>Income I want (£ a year, today's money)<input id="target" type="number" inputmode="decimal" min="0" step="any" value="12000"></label>
+<label id="ml">Added each month (£)<input id="monthly" type="number" inputmode="decimal" min="0" step="any" value="0"></label>
+<label>Years<input id="years" type="number" inputmode="numeric" min="1" max="60" step="1" value="20"></label>
+<label>Inflation (% a year)<input id="infl" type="number" inputmode="decimal" min="0" step="any" value="3"></label>
+</div>
+<div class="g three a">
+<label>First share (a label only)<input id="stock" value="Example share" maxlength="40" autocomplete="off"></label>
+<label>Growth (% a year)<input id="growth" type="number" inputmode="decimal" step="any" value="6"></label>
+<label>Dividend yield (%)<input id="yield" type="number" inputmode="decimal" min="0" step="any" value="4"></label>
+</div>
+<div class="g three b">
+<label>Second share (a label only)<input id="stock2" value="High yield example" maxlength="40" autocomplete="off"></label>
+<label>Growth (% a year)<input id="growth2" type="number" inputmode="decimal" step="any" value="2"></label>
+<label>Dividend yield (%)<input id="yield2" type="number" inputmode="decimal" min="0" step="any" value="7"></label>
+</div>
+</form>
+<fieldset><legend>Dividends</legend>
+<label><input type="radio" name="mode" id="reinvest" checked>Reinvest them</label>
+<label><input type="radio" name="mode" id="cash">Take the cash</label>
+</fieldset>
+<p id="err" role="alert"></p>
+<style>
+h2{font:600 17px/1.4 Inter,sans-serif;margin:8px 0;overflow-wrap:anywhere}
+svg{display:block;width:100%;height:clamp(260px,40vw,400px);touch-action:pan-y}
+svg text{fill:var(--soft);font:13px Inter,sans-serif}
+#read{color:var(--lime);min-height:1.55em;margin:4px 0 0;font-variant-numeric:tabular-nums}
+.key{display:flex;flex-wrap:wrap;gap:4px 24px;margin:0 0 8px}.key>span{display:flex;align-items:center;gap:8px}
+.key i{width:28px;border-top:3px solid var(--lime);flex:none}.kb i{border-top:3px dashed var(--coral)}
+.key span span,h3{overflow-wrap:anywhere}h3{font:600 18px/1.3 Inter,sans-serif;margin:0 0 6px}
+#shared{margin:16px 0 0}
+.outs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:0 32px}
+.out{border-top:3px solid var(--lime);margin-top:20px;padding-top:16px}
+.out b{display:block;font:700 clamp(36px,6.5vw,64px)/1.05 "Inter Tight",Inter,sans-serif;color:var(--lime);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+#sub1,#sub2{display:block;margin-top:6px}
+.out.b{border-top:3px dashed var(--coral)}.out.b b{color:var(--coral)}
+.note{color:var(--soft);font-size:14px;max-width:68ch;margin:16px 0 0}
+</style>
+<h2 id="ct">Value of the shares over time</h2>
+<p class="key"><span class="ka"><i></i><span id="n1"></span></span><span class="kb"><i></i><span id="n2"></span></span></p>
+<svg id="c" role="img" aria-labelledby="ct"></svg>
+<div id="read"></div>
+<p id="shared"></p>
+<div class="outs">
+<div class="out a"><h3 id="h1"></h3><span class="ol"></span><b id="big1"></b><span id="sub1"></span></div>
+<div class="out b"><h3 id="h2"></h3><span class="ol"></span><b id="big2"></b><span id="sub2"></span></div>
+</div>
+<p class="note">Assumes the same growth and yield every year, worked out once a year, before tax and fees. Monthly money is added at the end of each year, so it starts earning the year after, and the amount does not rise with inflation. The chart shows future pounds. Real returns move around and companies can cut dividends. Stock figures are not looked up. Educational, not investment advice.</p>
+</main>
+<script>
+{
+// One row per year: value of the shares at the end, dividends paid that year, and total money put in
+// Monthly money joins at the end of each year, so it starts earning the year after
+function project(start, monthly, growth, yld, years, reinvest){
+  const rows=[{year:0,value:start,dividend:0,paidIn:start}];
+  let value=start;
+  for(let y=1;y<=years;y++){
+    const dividend=value*yld/100;
+    value=value*(1+growth/100)+(reinvest?dividend:0)+monthly*12;
+    rows.push({year:y,value,dividend,paidIn:start+monthly*12*y});
+  }
+  return rows;
+}
+// Backwards: income rises in a straight line with money put in,
+// so find what £1 a month (or £1 up front) pays, then scale up. Rounds up to the next penny.
+function needed(target, start, growth, yld, years, reinvest){
+  const pays=(s,m)=>project(s,m,growth,yld,years,reinvest)[years].dividend;
+  const up=(gap,per)=>gap<=0?0:per>0?Math.ceil(gap/per*100-1e-6)/100:NaN;
+  return {monthly:up(target-pays(start,0),pays(0,1)),lump:up(target,pays(1,0))};
+}
+// What a future amount would buy at today's prices
+function todaysMoney(amount, inflation, years){return amount/(1+inflation/100)**years}
+const $=i=>document.getElementById(i);
+const pence=n=>n.toLocaleString('en-GB',{style:'currency',currency:'GBP'});
+const gbp=n=>n.toLocaleString('en-GB',{style:'currency',currency:'GBP',maximumFractionDigits:n&&n<100?2:0,minimumFractionDigits:0});
+const short=n=>n>=1e4?'£'+n.toLocaleString('en-GB',{notation:'compact',maximumFractionDigits:1}):gbp(n);
+let sets=[],geo=null;
+function calc(){
+  const n=i=>$(i).value.trim()===''?NaN:Number($(i).value);
+  const goal=$('goal').checked,re=$('reinvest').checked,want=n('target'),s=n('start'),m=goal?0:n('monthly'),y=n('years'),inf=n('infl');
+  $('tl').hidden=!goal;$('ml').hidden=goal;
+  const shares=['','2'].map((k,i)=>({name:$('stock'+k).value.trim()||(i?'Second share':'First share'),g:n('growth'+k),d:n('yield'+k)}));
+  let e=!(s>=0&&s<=1e9)?'Enter a starting amount from £0 to £1 billion.':goal&&!(want>=0&&want<=1e9)?'Enter the income you want, from £0 to £1 billion.':!(m>=0&&m<=1e7)?'Enter a monthly amount from £0 to £10 million.':!(Number.isInteger(y)&&y>=1&&y<=60)?'Enter whole years from 1 to 60.':!(inf>=0&&inf<=50)?'Enter inflation between 0 and 50.':'';
+  for(const h of shares)if(!e)e=!(h.g>=-100&&h.g<=100)?h.name+': enter growth between -100 and 100.':!(h.d>=0&&h.d<=100)?h.name+': enter a yield between 0 and 100.':'';
+  const future=e?0:want*(1+inf/100)**y;
+  for(const h of shares)if(!e){
+    h.m=m;
+    if(goal){
+      h.need=needed(future,s,h.g,h.d,y,re);
+      if(!(h.need.lump>=0))e=h.name+' has no dividend yield or no value left, so it cannot pay an income.';
+      else if(!(h.need.monthly>=0))e='Monthly money added in year 1 pays no dividend until year 2. Try 2 years or more.';
+      else h.m=h.need.monthly;
+    }
+    if(!e)h.rows=project(s,h.m,h.g,h.d,y,re);
+  }
+  $('err').textContent=e;
+  sets=e?[]:shares;
+  document.querySelectorAll('.ol').forEach(o=>o.textContent=goal?'Invest each month, on top of your starting amount':e?'Dividends':'Dividends paid in year '+y);
+  shares.forEach((h,i)=>{
+    const k=i+1,last=e?0:h.rows[y];
+    $('n'+k).textContent=$('h'+k).textContent=h.name;
+    $('big'+k).textContent=e?'':goal?pence(h.need.monthly):gbp(last.dividend);
+    $('sub'+k).textContent=e?'':goal?`Or invest ${pence(h.need.lump)} once today, with nothing monthly`:`Buys what ${gbp(todaysMoney(last.dividend,inf,y))} buys today. Shares worth ${gbp(last.value)}.`;
+  });
+  $('shared').textContent=e?'':goal?`Both plans pay ${gbp(future)} in year ${y}, which buys what ${gbp(want)} buys today.`:`You put in ${gbp(s+m*12*y)} in total for each share.`;
+  $('read').textContent=e?'':'Point at or tap the chart to read any year.';
+  draw();
+}
+function draw(){
+  const v=$('c'),w=v.clientWidth,h=v.clientHeight;
+  if(!sets.length||!w){v.innerHTML='';geo=null;return}
+  const max=Math.max(...sets.flatMap(q=>q.rows.map(r=>r.value)))||1,p=10**Math.floor(Math.log10(max/4));
+  const step=[1,2,2.5,5,10].map(k=>k*p).find(k=>k*4>=max),top=step*4,N=sets[0].rows.length-1;
+  const L=66,R=12,T=12,B=30,X=i=>L+(w-L-R)*i/N,Y=a=>T+(h-T-B)*(1-a/top);
+  let o='';
+  for(let i=0;i<=4;i++)o+=`<line x1="${L}" x2="${w-R}" y1="${Y(i*step)}" y2="${Y(i*step)}" stroke="var(--line)"/><text x="${L-8}" y="${Y(i*step)+4}" text-anchor="end">${short(i*step)}</text>`;
+  const gap=Math.max(1,Math.ceil(N/(w<500?4:10)));
+  for(let i=0;i<=N;i+=gap)o+=`<text x="${X(i)}" y="${h-8}" text-anchor="middle">${i?i:'Start'}</text>`;
+  sets.forEach((q,k)=>{const c=k?'var(--coral)':'var(--lime)';
+    o+=`<polyline class="ln" points="${q.rows.map((r,i)=>X(i)+','+Y(r.value)).join(' ')}" fill="none" stroke="${c}" stroke-width="3" stroke-linejoin="round"${k?' stroke-dasharray="9 7"':''}/><circle id="dot${k}" r="6" fill="${c}" cx="-20" cy="-20"/>`});
+  v.innerHTML=o;geo={L,R,w,N,X,Y};
+}
+function point(e){
+  if(!geo)return;
+  const x=e.clientX-$('c').getBoundingClientRect().left;
+  const i=Math.max(0,Math.min(geo.N,Math.round((x-geo.L)/(geo.w-geo.L-geo.R)*geo.N)));
+  $('read').replaceChildren(...sets.map((q,k)=>{
+    const r=q.rows[i],d=document.createElement('div');
+    $('dot'+k).setAttribute('cx',geo.X(i));$('dot'+k).setAttribute('cy',geo.Y(r.value));
+    if(k)d.style.color='var(--coral)';
+    d.textContent=`${i?'Year '+i:'Start'}, ${q.name}: worth ${gbp(r.value)}`+(i?`, dividends paid ${gbp(r.dividend)}`:'');
+    return d;
+  }));
+}
+$('f').addEventListener('submit',e=>e.preventDefault());
+document.querySelectorAll('input').forEach(i=>{i.addEventListener('input',calc);i.addEventListener('change',calc)});
+$('c').addEventListener('pointermove',point);$('c').addEventListener('pointerdown',point);
+const ro=new ResizeObserver(draw);ro.observe($('c'));
+calc();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body></html>
