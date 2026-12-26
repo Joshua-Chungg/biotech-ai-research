@@ -17,6 +17,18 @@ Every template follows the same structure: **context, task, constraints, output 
 | [bull-bear-case.md](bull-bear-case.md) | Setting out both sides of a company, with no buy or sell verdict |
 | [self-correction-chain.md](self-correction-chain.md) | A 3 step draft, critique and rewrite chain for any piece of writing |
 
+## Templates added in Week 3
+
+These are looser than the templates above: some work from an attached PDF, web sources or my own notes instead of pasted text in XML tags. Some include notes from runs on real, public sources.
+
+| Template | Use it for |
+|---|---|
+| [readout_summary.md](readout_summary.md) | Summarising any trial readout, with conflicting numbers flagged |
+| [paper_summary_from_pdf.md](paper_summary_from_pdf.md) | Summarising an attached paper, with a quote or location and page for each item |
+| [landscape_deep_research.md](landscape_deep_research.md) | Mapping approved and pipeline drugs in a class, with every claim cited |
+| [bear_case_attack.md](bear_case_attack.md) | Getting the model to argue against my own thesis |
+| [linkedin_from_notes.md](linkedin_from_notes.md) | Turning my own rough notes into a LinkedIn post without adding facts |
+
 ## Clinical research templates
 
 | Template | Use it for |

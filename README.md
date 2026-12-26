@@ -28,9 +28,9 @@ See [`00-coverage-shortlist/`](00-coverage-shortlist/). Each company passed the 
 | Step | Folder | What it shows | Status |
 |---|---|---|---|
 | 0 | `00-coverage-shortlist/` | Shortlist of 3 to 5 listed oncology biotechs, with conflict check | In progress |
-| 1 | `01-analyst-prompt-library/` | 10 reusable analyst prompts with example outputs | Planned |
-| 2 | `02-readout-summary/` | A trial readout summary with every number traced to source | Planned |
-| 3 | `03-rnpv-calculator/` | Risk adjusted NPV notebook with a sensitivity table | Planned |
+| 1 | `01-analyst-prompt-library/` | 10 reusable analyst prompts with example outputs | Done |
+| 2 | `02-readout-summary/` | A trial readout summary with every number traced to source | Done |
+| 3 | `03-rnpv-palazestrant/` | Risk adjusted NPV notebook with a sensitivity table | Done |
 | 4 | `04-pipeline-table/` | Competitor pipeline table pulled from the ClinicalTrials.gov API | Planned |
 | 5 | `05-cited-document-qa/` | Q&A bot over company filings that cites every answer, with an eval | Planned |
 | 6 | `06-catalyst-tracker-agent/` | Scheduled agent that drafts a one page catalyst update | Planned |
