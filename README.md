@@ -28,7 +28,7 @@ See [`00-coverage-shortlist/`](00-coverage-shortlist/). Each company passed the 
 | Step | Folder | What it shows | Status |
 |---|---|---|---|
 | 0 | `00-coverage-shortlist/` | Shortlist of 3 to 5 listed oncology biotechs, with conflict check | In progress |
-| 1 | `01-analyst-prompt-library/` | 10 reusable analyst prompts with example outputs | Done |
+| 1 | `01-analyst-prompt-library/` | 13 reusable analyst prompts with example outputs | Done |
 | 2 | `02-readout-summary/` | A trial readout summary with every number traced to source | Done |
 | 3 | `03-rnpv-palazestrant/` | Risk adjusted NPV notebook with a sensitivity table | Done |
 | 4 | `04-pipeline-table/` | Competitor pipeline table pulled from the ClinicalTrials.gov API | Planned |
@@ -36,7 +36,7 @@ See [`00-coverage-shortlist/`](00-coverage-shortlist/). Each company passed the 
 | 6 | `06-catalyst-tracker-agent/` | Scheduled agent that drafts a one page catalyst update | Planned |
 | 7 | `07-initiation-note/` | Capstone initiation note on one company | Planned |
 
-Also: `journal/` (weekly learning notes) and `computational/` (Python, maths and computing foundations).
+Also: `journal/` (weekly learning notes), `computational/` (Python, maths and computing foundations) and [`dividend-calculator/`](dividend-calculator/) (a one page dividend growth calculator).
 
 ## Skills
 
