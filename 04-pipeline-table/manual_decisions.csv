@@ -1,0 +1,8 @@
+nct_id,decision,reason
+NCT06144944,include,HER2-low and HR+; HER2-low counts as HER2 negative here
+NCT06561607,include,HER2-low and HR+; HER2-low counts as HER2 negative here
+NCT03425838,include,SONIA; HR+ advanced trial whose registry text does not state HER2 status
+NCT06195709,include,ER+/HER2 negative; treatments are registered as combination product instead of drug
+NCT06926868,exclude,HR-low rather than HR+
+NCT06966700,exclude,HR-low rather than HR+
+NCT00288002,exclude,Completed with no primary completion date; started in 2005
