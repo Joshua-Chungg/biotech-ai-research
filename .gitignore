@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+conflicts.txt
+raw_trials.json
+conflict_trials.txt

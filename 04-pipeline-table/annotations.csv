@@ -1,0 +1,111 @@
+nct_id,setting,tested_drug,mechanism,mechanism_source,mechanism_quote_from,mechanism_quote,rival,evidence
+NCT02246621,advanced,abemaciclib,CDK4/6 inhibitor,registry,NCT02107703,"Abemaciclib, a CDK4/6 Inhibitor",indirect,Abemaciclib | Locoregionally Recurrent or Metastatic
+NCT02107703,advanced,abemaciclib,CDK4/6 inhibitor,registry,NCT02107703,"Abemaciclib, a CDK4/6 Inhibitor",indirect,Abemaciclib | Locally Advanced or Metastatic
+NCT02763566,advanced,abemaciclib,CDK4/6 inhibitor,registry,NCT02107703,"Abemaciclib, a CDK4/6 Inhibitor",indirect,Abemaciclib | Locoregionally Recurrent or Metastatic
+NCT03155997,early,abemaciclib,CDK4/6 inhibitor,registry,NCT02107703,"Abemaciclib, a CDK4/6 Inhibitor",no,Abemaciclib | Early Stage
+NCT02115282,advanced,entinostat,HDAC inhibitor,registry,NCT02115282,HDAC inhibitor SNDX-275,indirect,Entinostat | Locally Advanced or Metastatic
+NCT01805271,early,everolimus,mTOR inhibitor,registry,NCT07062965,mTOR inhibitor,no,Everolimus | Primary Breast Cancer
+NCT02513394,early,palbociclib,CDK4/6 inhibitor,registry,NCT05501886,Palbociclib is a CDK4/6 inhibitor,no,Palbociclib | Early Breast Cancer
+NCT01674140,early,everolimus,mTOR inhibitor,registry,NCT07062965,mTOR inhibitor,no,Everolimus | Adjuvant Endocrine Therapy
+NCT04109066,early,nivolumab,PD-1 antibody,AI knowledge,,,no,Nivolumab | early stage breast cancer
+NCT01272037,early,chemotherapy added to endocrine therapy,chemotherapy,AI knowledge,,,no,with or without chemotherapy | Adjuvant Endocrine Therapy
+NCT02767661,advanced,capecitabine (metronomic),chemotherapy,AI knowledge,,,indirect,Metronomic Capecitabine | advanced/metastatic
+NCT03901339,advanced,sacituzumab govitecan,TROP2 antibody-drug conjugate,AI knowledge,,,indirect,Sacituzumab Govitecan | Metastatic Breast Cancer
+NCT05375461,advanced,TQB3616,CDK2/4/6 inhibitor,registry,NCT05365178,TQB3616 capsule is a CDK (cyclin-dependent kinases) 2/4/6 kinase inhibitor,indirect,TQB3616 | Advanced Breast Cancer
+NCT05169567,advanced,abemaciclib,CDK4/6 inhibitor,registry,NCT02107703,"Abemaciclib, a CDK4/6 Inhibitor",indirect,Abemaciclib | Advanced or Metastatic
+NCT05077449,advanced,XZP-3287,CDK4/6 inhibitor,AI knowledge,,,indirect,XZP-3287 | Recurrent/Metastatic
+NCT04975308,advanced,imlunestrant (alone and with abemaciclib),oral oestrogen receptor degrader (SERD),AI knowledge,,,direct,how well imlunestrant works compared to standard hormone therapy | Locally Advanced or Metastatic
+NCT05654623,advanced,vepdegestrant (ARV-471),oestrogen receptor degrader (PROTAC),AI knowledge,,,direct,ARV-471 (PF-07850327) VS FULVESTRANT | Advanced Metastatic
+NCT06009627,early,dalpiciclib,CDK4/6 inhibitor,registry,NCT07432178,CDK4/6 inhibitor Dalpiciclib,no,dalpiciclib | Neoadjuvant Endocrine Therapy
+NCT04158362,advanced,"abemaciclib plus endocrine therapy, versus chemotherapy",CDK4/6 inhibitor,registry,NCT02107703,"Abemaciclib, a CDK4/6 Inhibitor",indirect,combination of endocrine therapy | Metastatic
+NCT04263298,advanced,fulvestrant (maintenance),"oestrogen receptor degrader (SERD), long established",AI knowledge,,,no,Fulvestrant Versus Capecitabine as Maintenance Therapy | recurrent metastatic
+NCT05365178,advanced,TQB3616,CDK2/4/6 inhibitor,registry,NCT05365178,TQB3616 capsule is a CDK (cyclin-dependent kinases) 2/4/6 kinase inhibitor,indirect,TQB3616 | Advanced Breast Cancer
+NCT05063136,early,capecitabine (metronomic),chemotherapy,AI knowledge,,,no,Capecitabine Metronomic Chemotherapy | early breast cancer
+NCT05212454,early,capecitabine,chemotherapy,AI knowledge,,,no,Adjuvant Capecitabine | early-stage breast cancer
+NCT05257395,advanced,XZP-3287,CDK4/6 inhibitor,AI knowledge,,,indirect,XZP-3287 | Recurrent/Metastatic
+NCT06998108,advanced,BEBT-209,CDK4/6 inhibitor,AI knowledge,,,indirect,BEBT-209 | Locally Advanced or Metastatic
+NCT05851014,advanced,GB491,CDK4/6 inhibitor,AI knowledge,,,indirect,GB491 | Locally Advanced or Metastatic
+NCT04895358,advanced,pembrolizumab,PD-1 antibody,AI knowledge,,,indirect,Pembrolizumab | Recurrent Inoperable or Metastatic
+NCT05744687,advanced,SPH4336,CDK4/6 inhibitor,AI knowledge,,,indirect,SPH4336 | Locally Advanced or Metastatic
+NCT02535221,early,goserelin plus tamoxifen or aromatase inhibitor,endocrine therapy (ovarian suppression plus anti-oestrogen),AI knowledge,,,no,Neoadjuvant Endocrine Therapy | primary breast cancer
+NCT05501886,advanced,gedatolisib,PI3K/mTOR inhibitor,registry,NCT05501886,Gedatolisib is an intravenously administered pan-PI3K/mTOR inhibitor,indirect,Gedatolisib | Advanced or Metastatic
+NCT06343948,advanced,BL-B01D1,EGFR/HER3 bispecific antibody-drug conjugate,AI knowledge,,,indirect,"BL-B01D1 | Unresectable Locally Advanced, Recurrent, or Metastatic"
+NCT06929325,advanced,sirolimus (albumin-bound),mTOR inhibitor,AI knowledge,,,indirect,Sirolimus for Injection (Albumin-bound) | Locally Advanced or Metastatic
+NCT06913777,early,"adebrelimab plus famitinib, fluzoparib or apatinib, by tumour subtype","several (PD-L1 antibody, PARP inhibitor, VEGFR inhibitors)",AI knowledge,,,no,Precision Medicine Agents | Early-Stage
+NCT04851613,advanced,afuresertib,AKT inhibitor,AI knowledge,,,indirect,Afuresertib | Locally Advanced or Metastatic
+NCT06016738,advanced,palazestrant (OP-1250),complete oestrogen receptor antagonist (CERAN) and degrader (SERD),registry,NCT07085767,Complete Estrogen Receptor Antagonist (CERAN),reference,palazestrant (OP-1250) | Advanced or Metastatic
+NCT06954961,advanced,D-0502,oral oestrogen receptor degrader (SERD),AI knowledge,,,direct,D-0502 With Fulvestrant | Locally Advanced or Metastatic
+NCT03820830,early,palbociclib,CDK4/6 inhibitor,registry,NCT05501886,Palbociclib is a CDK4/6 inhibitor,no,Adjuvant Palbociclib | Resected Isolated Locoregional Recurrence
+NCT04639986,advanced,sacituzumab govitecan,TROP2 antibody-drug conjugate,AI knowledge,,,indirect,Sacituzumab Govitecan | Metastatic Breast Cancer
+NCT05780567,early,TQB3616,CDK2/4/6 inhibitor,registry,NCT05365178,TQB3616 capsule is a CDK (cyclin-dependent kinases) 2/4/6 kinase inhibitor,no,TQB3616 | Adjuvant Therapy
+NCT05860465,advanced,SPH4336,CDK4/6 inhibitor,AI knowledge,,,indirect,SPH4336 | Locally Advanced or Metastatic
+NCT06081959,advanced,SKB264 (sacituzumab tirumotecan),TROP2 antibody-drug conjugate,AI knowledge,,,indirect,"SKB264 | Unresectable Locally Advanced, Recurrent or Metastatic"
+NCT05038735,advanced,alpelisib,PI3K-alpha inhibitor,AI knowledge,,,indirect,Alpelisib | Advanced Breast Cancer
+NCT04906395,early,leuprolide (TOL2506),GnRH agonist (ovarian suppression),AI knowledge,,,no,"TOL2506 | Stage I, II, or III"
+NCT06447623,advanced,apatinib,VEGFR2 inhibitor,AI knowledge,,,indirect,Apatinib | advanced or metastatic
+NCT06341621,early,abemaciclib without chemotherapy,CDK4/6 inhibitor,registry,NCT02107703,"Abemaciclib, a CDK4/6 Inhibitor",no,abemaciclib without chemo | early breast cancer
+NCT06977893,early,toripalimab,PD-1 antibody,AI knowledge,,,no,Toripalimab | Neoadjuvant Chemotherapy
+NCT05696626,advanced,lasofoxifene,selective oestrogen receptor modulator (SERM),AI knowledge,,,direct,lasofoxifene and abemaciclib compared to fulvestrant and abemaciclib | Locally Advanced or Metastatic
+NCT01953588,early,"fulvestrant, alone or with anastrozole","oestrogen receptor degrader (SERD), long established",AI knowledge,,,no,neoadjuvant endocrine therapy with fulvestrant | early stage breast cancer
+NCT05909397,advanced,vepdegestrant (ARV-471),oestrogen receptor degrader (PROTAC),AI knowledge,,,direct,VEPDEGESTRANT (ARV-471/PF-07850327) PLUS PALBOCICLIB VERSUS LETROZOLE PLUS PALBOCICLIB | locally advanced or metastatic
+NCT06383767,advanced,ESG401,TROP2 antibody-drug conjugate,AI knowledge,,,indirect,ESG401 | Locally Advanced or Metastatic
+NCT07071337,advanced,SKB264 (sacituzumab tirumotecan),TROP2 antibody-drug conjugate,AI knowledge,,,indirect,"SKB264 | Unresectable Locally Advanced, Relapsed, or Metastatic"
+NCT06312176,advanced,sacituzumab tirumotecan (alone and with pembrolizumab),TROP2 antibody-drug conjugate,AI knowledge,,,indirect,sacituzumab tirumotecan | Unresectable Locally Advanced or Metastatic
+NCT07062965,advanced,prifetrastat (PF-07248144),KAT6 inhibitor,registry,NCT07062965,KAT6 inhibitor,indirect,PF-07248144 | ADVANCED/METASTATIC
+NCT04055493,early,ribociclib,CDK4/6 inhibitor,registry,NCT06757634,Palbociclib and ribociclib are CDK4/6 inhibitors,no,Ribociclib | Early Breast Cancer
+NCT06382948,advanced,everolimus (added to elacestrant),mTOR inhibitor,registry,NCT07062965,mTOR inhibitor,indirect,Elacestrant Plus Everolimus Versus Elacestrant | recurrent or metastatic
+NCT05514054,early,imlunestrant,oral oestrogen receptor degrader (SERD),AI knowledge,,,no,Imlunestrant | Early Breast Cancer
+NCT06612814,advanced,fluzoparib,PARP inhibitor,registry,NCT06612814,Fluzoparib(Parp inhibitor),indirect,Fluzoparib | recurrent metastatic
+NCT05904964,advanced,disitamab vedotin,HER2 antibody-drug conjugate,AI knowledge,,,indirect,Disitamab Vedotin | Metastatic Breast Cancer
+NCT05840211,advanced,sacituzumab govitecan,TROP2 antibody-drug conjugate,AI knowledge,,,indirect,"Sacituzumab Govitecan | Locally Advanced, or Metastatic"
+NCT06407401,early,duloxetine or furosemide (side-effect relief),antidepressant (SNRI) or diuretic,AI knowledge,,,no,duloxetine or furosemide | Early Breast Cancer
+NCT06982521,advanced,zovegalisib (RLY-2608),PI3K-alpha inhibitor,AI knowledge,,,indirect,zovegalisib | Locally Advanced or Metastatic
+NCT05891093,early,fluzoparib,PARP inhibitor,registry,NCT06612814,Fluzoparib(Parp inhibitor),no,Fluzoparib | Early Breast Cancer
+NCT04565054,early,abemaciclib,CDK4/6 inhibitor,registry,NCT02107703,"Abemaciclib, a CDK4/6 Inhibitor",no,Abemaciclib | high-risk early breast cancer
+NCT06377852,advanced,palbociclib or ribociclib (dosing study),CDK4/6 inhibitor,registry,NCT06757634,Palbociclib and ribociclib are CDK4/6 inhibitors,indirect,dosing strategy for CDK4/6 inhibitors | Metastatic Breast Cancer
+NCT06680921,advanced,SIM0270 (with everolimus),oral oestrogen receptor degrader (SERD),AI knowledge,,,direct,SIM0270 combined with everolimus | Locally Advanced or Metastatic
+NCT07393321,advanced,NTQ1062,AKT inhibitor,registry,NCT07393321,small-molecule AKT inhibitor NTQ1062,indirect,NTQ1062 | Locally Advanced (Unresectable) or Metastatic
+NCT07974954,early,culmerciclib,CDK2/4/6 inhibitor,registry,NCT08016203,culmerciclib is a CDK2/4/6 inhibitor,no,Culmerciclib | Early-Stage Breast Cancer
+NCT06044623,advanced,CDK4/6 inhibitors (dosing study),CDK4/6 inhibitor,registry,NCT06760637,CDK4/6 inhibitor,indirect,Dose Optimization of CDK 4/6-inhibitors | locoregionally recurrent or metastatic
+NCT07784036,advanced,JYP0035,PI3K-alpha inhibitor,AI knowledge,,,indirect,JYP0035 | Advanced Breast Cancer
+NCT07085767,advanced,palazestrant,complete oestrogen receptor antagonist (CERAN) and degrader (SERD),registry,NCT07085767,Complete Estrogen Receptor Antagonist (CERAN),reference,Palazestrant | locally advanced or metastatic
+NCT07648914,advanced,BL-B01D1,EGFR/HER3 bispecific antibody-drug conjugate,AI knowledge,,,indirect,"BL-B01D1 | Unresectable Locally Advanced, Recurrent, or Metastatic"
+NCT07382687,advanced,famitinib (added to SHR-A1811),multi-kinase inhibitor (including VEGFR),AI knowledge,,,indirect,Famitinib | recurrent and metastatic
+NCT06760637,advanced,atirmociclib (PF-07220060),CDK4 inhibitor,registry,NCT06760637,CDK4 inhibitor,indirect,PF-07220060 | ADVANCED/METASTATIC
+NCT07340658,advanced,"letrozole, long-acting injection",aromatase inhibitor,AI knowledge,,,indirect,Letrozole SIE | Inoperable Locally Advanced or Metastatic
+NCT06757634,advanced,gedatolisib,PI3K/mTOR inhibitor,registry,NCT05501886,Gedatolisib is an intravenously administered pan-PI3K/mTOR inhibitor,indirect,Gedatolisib | locally advanced or metastatic
+NCT07174336,advanced,tersolisib (LY4064809),PI3K-alpha inhibitor,AI knowledge,,,indirect,LY4064809 | Advanced Breast Cancer
+NCT07207070,advanced,JS105,PI3K-alpha inhibitor,AI knowledge,,,indirect,JS105 | Recurrent or Metastatic
+NCT05901428,early,docetaxel plus carboplatin,chemotherapy,AI knowledge,,,no,Docetaxel Plus Carboplatin | early-stage
+NCT07492641,advanced,BGB-43395,CDK4 inhibitor,registry,NCT07492641,BGB-43395 is a drug that blocks a protein called cyclin dependent kinase 4 (CDK4),indirect,BGB-43395 | Advanced or Metastatic
+NCT07061717,advanced,hydroxychloroquine plus palbociclib,autophagy inhibitor plus CDK4/6 inhibitor,AI knowledge,,,indirect,Palbociclib and Hydroxychloroquine | recurrent or metastatic
+NCT07391774,early,"ribociclib plus hormone therapy, without chemotherapy",CDK4/6 inhibitor,registry,NCT06757634,Palbociclib and ribociclib are CDK4/6 inhibitors,no,ribociclib | Stage II Breast Cancer
+NCT06492616,early,elacestrant,oestrogen receptor antagonist and degrader,registry,NCT07242352,orally active oestrogen receptor-α (ERα) antagonist and degrader,no,Elacestrant | Early Breast Cancer
+NCT05827081,early,ribociclib,CDK4/6 inhibitor,registry,NCT06757634,Palbociclib and ribociclib are CDK4/6 inhibitors,no,Ribociclib | Early Breast Cancer
+NCT08016203,early,culmerciclib,CDK2/4/6 inhibitor,registry,NCT08016203,culmerciclib is a CDK2/4/6 inhibitor,no,Culmerciclib | High-Risk Early Breast Cancer
+NCT07958743,advanced,FWD1802,oral selective oestrogen receptor degrader (SERD),registry,NCT07958743,FWD1802 is a novel oral selective estrogen receptor degrader (SERD),direct,FWD1802 is a novel oral selective estrogen receptor degrader (SERD) | Locally Advanced or Metastatic
+NCT07400523,early,ribociclib,CDK4/6 inhibitor,registry,NCT06757634,Palbociclib and ribociclib are CDK4/6 inhibitors,no,Ribociclib | Early Breast Cancer
+NCT05645536,unclear,leuprolide (TOL2506),GnRH agonist (ovarian suppression),AI knowledge,,,no,suppressing ovarian function in premenopausal women
+NCT07005557,early,"CDK4/6 inhibitor plus endocrine therapy, without chemotherapy",CDK4/6 inhibitor,registry,NCT06760637,CDK4/6 inhibitor,no,CDK4/6 inhibitor | early-stage breast cancer
+NCT03701334,early,ribociclib,CDK4/6 inhibitor,registry,NCT06757634,Palbociclib and ribociclib are CDK4/6 inhibitors,no,Ribociclib | Early Breast Cancer
+NCT06996093,early,"CDK4/6 inhibitor plus endocrine therapy, without chemotherapy",CDK4/6 inhibitor,registry,NCT06760637,CDK4/6 inhibitor,no,Chemotherapy Omission | Early-stage breast cancer
+NCT08007987,advanced,sironestrant,unknown,none,,,direct,Sironestrant in Combination With Palbociclib Versus Fulvestrant in Combination With Palbociclib | Locally Advanced or Metastatic
+NCT06637150,early,dalpiciclib,CDK4/6 inhibitor,registry,NCT07432178,CDK4/6 inhibitor Dalpiciclib,no,Dalpicilib | Early Breast Cancer
+NCT04584853,early,abemaciclib,CDK4/6 inhibitor,registry,NCT02107703,"Abemaciclib, a CDK4/6 Inhibitor",no,Abemaciclib | primary breast cancer
+NCT03725059,early,pembrolizumab,PD-1 antibody,AI knowledge,,,no,Pembrolizumab | Early-Stage
+NCT07432178,early,dalpiciclib without chemotherapy,CDK4/6 inhibitor,registry,NCT07432178,CDK4/6 inhibitor Dalpiciclib,no,Dalpiciclib | early breast cancer
+NCT07762885,early,none (tests leaving out radiotherapy),unknown,none,,,no,Omission of Adjuvant Radiotherapy | Ductal Carcinoma In Situ
+NCT07106632,early,none (tests using a genomic score to guide treatment),unknown,none,,,no,test-directed treatment | Early Breast Cancer
+NCT07467330,advanced,"capecitabine (metronomic, added to dalpiciclib)",chemotherapy,AI knowledge,,,indirect,Metronomic Capecitabine | Recurrent Metastatic
+NCT05879926,early,chemotherapy added to ovarian suppression and endocrine therapy,chemotherapy,AI knowledge,,,no,Addition of Adjuvant Chemotherapy | early-stage breast cancer
+NCT05512364,early,elacestrant,oestrogen receptor antagonist and degrader,registry,NCT07242352,orally active oestrogen receptor-α (ERα) antagonist and degrader,no,elacestrant | ctDNA relapse
+NCT07060807,advanced,patritumab deruxtecan,HER3 antibody-drug conjugate,AI knowledge,,,indirect,Patritumab Deruxtecan | Unresectable Locally Advanced or Metastatic
+NCT07153757,early,none (tests a shorter course of endocrine therapy),unknown,none,,,no,Endocrine De-escalation Therapy | Early Stage Breast Cancer
+NCT07242352,early,elacestrant,oestrogen receptor antagonist and degrader,registry,NCT07242352,orally active oestrogen receptor-α (ERα) antagonist and degrader,no,Elacestrant | Early Breast Cancer
+NCT07237256,early,"ribociclib plus endocrine therapy, without chemotherapy",CDK4/6 inhibitor,registry,NCT06757634,Palbociclib and ribociclib are CDK4/6 inhibitors,no,Ribociclib | Early Breast Cancer
+NCT07190443,early,abemaciclib,CDK4/6 inhibitor,registry,NCT02107703,"Abemaciclib, a CDK4/6 Inhibitor",no,Adjuvant Abemaciclib | locoregional recurrence
+NCT07671885,early,none (tests response-guided endocrine therapy),unknown,none,,,no,Response-Guided Therapy | Neoadjuvant Endocrine Therapy
+NCT03425838,advanced,CDK4/6 inhibitors (timing study),CDK4/6 inhibitor,registry,NCT06760637,CDK4/6 inhibitor,indirect,adding CDK 4/6 to first rather than second line | recurrent or metastatic
+NCT06195709,advanced,none (strategy trial choosing endocrine therapy or chemotherapy),unknown,none,,,no,Eclectic is a strategy trial | Metastatic Breast Cancer
+NCT06144944,early,pyrotinib,HER2-family kinase inhibitor,AI knowledge,,,no,Neoadjuvant Pyrotinib | High-risk Early Breast Cancer
+NCT06561607,advanced,TQB2102,HER2 antibody-drug conjugate,registry,NCT06561607,TQB2102 is a next-generation HER2 Antibody-Drug Conjugate (ADC),indirect,TQB2102 | Recurrent/Metastatic
